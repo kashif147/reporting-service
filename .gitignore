@@ -99,3 +99,7 @@ Thumbs.db
 # npmrc (created dynamically in CI/CD)
 .npmrc
 
+
+# Database exports (scripts/export-import-db.sh writes here). They contain member and staff data and must
+# never be committed.
+backups/

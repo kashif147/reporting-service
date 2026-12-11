@@ -6,3 +6,6 @@
 **/.env.*
 *.env
 **/*.env
+
+# Database exports contain member and staff data and are never part of the image.
+backups/
